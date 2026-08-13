@@ -1,0 +1,27 @@
+<svg width="240" height="180" viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg">
+  <!-- sun -->
+  <circle cx="40" cy="34" r="19" fill="#FFD166"/>
+  <!-- sparkle -->
+  <g stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.85">
+    <line x1="100" y1="20" x2="100" y2="26"/>
+    <line x1="97" y1="23" x2="103" y2="23"/>
+  </g>
+  <!-- cloud -->
+  <g>
+    <ellipse cx="70" cy="42" rx="30" ry="19" fill="#ffffff"/>
+    <ellipse cx="52" cy="46" rx="20" ry="15" fill="#e7ecf3"/>
+    <ellipse cx="86" cy="46" rx="18" ry="14" fill="#ffffff"/>
+  </g>
+  <!-- rain -->
+  <g fill="#ffffff">
+    <rect x="30" y="66" width="6" height="6" rx="1.5"/>
+    <rect x="46" y="66" width="6" height="6" rx="1.5"/>
+    <rect x="62" y="66" width="6" height="6" rx="1.5"/>
+    <rect x="78" y="66" width="6" height="6" rx="1.5"/>
+    <rect x="94" y="66" width="6" height="6" rx="1.5"/>
+    <rect x="38" y="78" width="6" height="6" rx="1.5"/>
+    <rect x="54" y="78" width="6" height="6" rx="1.5"/>
+    <rect x="70" y="78" width="6" height="6" rx="1.5"/>
+    <rect x="86" y="78" width="6" height="6" rx="1.5"/>
+  </g>
+</svg>
